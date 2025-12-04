@@ -1,0 +1,258 @@
+/* filepath: c:\Users\AT-informatics\Documents\maram_birthday\style.css */
+body {
+  font-family: 'Dancing Script', cursive; /* Girly cursive font */
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffe4e1, #ffb6c1); /* Soft pink gradient */
+  color: #333;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #ffcccb, #ff69b4); /* Pink gradient */
+  color: white;
+  border-radius: 0 0 20px 20px; /* Rounded bottom */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+  margin: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#countdown {
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+  color: #ff1493; /* Deep pink */
+}
+
+.guestbook {
+  padding: 3rem 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  margin: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.guestbook h2 {
+  text-align: center;
+  color: #ff69b4;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+input, textarea {
+  width: 90%;
+  max-width: 500px;
+  padding: 0.75rem;
+  border: 2px solid #ffb6c1;
+  border-radius: 10px;
+  font-family: 'Arial', sans-serif; /* Override for inputs */
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #ff69b4, #ff1493);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s; /* Modern hover effect */
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Remove #messages and .guestbook styles, and add these new ones */
+
+.wish-jar-section {
+  padding: 3rem 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  margin: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.wish-jar-container {
+  position: relative;
+  width: 250px;
+  height: 300px; /* Adjusted height for the new jar */
+  margin: 1rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+/* Remove the .wish-jar-img style */
+
+/* New CSS Jar Styles */
+.css-jar {
+  position: relative;
+  width: 200px;
+  height: 250px;
+}
+
+.jar-lid {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 20px;
+  background: #ffb6c1; /* Light pink lid */
+  border-radius: 10px 10px 5px 5px;
+  border: 3px solid #ff69b4;
+  z-index: 3;
+}
+
+.jar-neck {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.5);
+  border-left: 3px solid #ffb6c1;
+  border-right: 3px solid #ffb6c1;
+  z-index: 2;
+}
+
+.jar-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 220px;
+  background: rgba(255, 255, 255, 0.4); /* Semi-transparent body */
+  border: 3px solid #ffb6c1;
+  border-radius: 15px 15px 45px 45px; /* Rounded bottom */
+  overflow: hidden;
+  z-index: 1;
+}
+
+#wish-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.wish-star {
+  position: absolute;
+  left: 50%;
+  bottom: -20px; /* Start from below the form */
+  font-size: 2rem;
+  color: #ffc700;
+  text-shadow: 0 0 5px #ffa500;
+  animation: flyToJar 2s ease-in-out forwards;
+  opacity: 0;
+}
+
+@keyframes flyToJar {
+  0% {
+    transform: translate(-50%, 100px) scale(1.5);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-50%, -100px) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--x-end), var(--y-end)) scale(0.3);
+    opacity: 0.8;
+  }
+}
+
+#quiz-results { /* This can be removed if not used elsewhere */
+  display: none;
+}
+
+#messages {
+  margin-top: 1.5rem;
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gallery {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: rgba(255, 255, 255, 0.8);
+  margin: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.gallery-images img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.gallery-images img:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #ffcccb, #ff69b4);
+  color: white;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Fade-in animation for modern feel */
+.fade-in {
+  animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  header, .hero, .guestbook, .gallery, footer {
+    margin: 1rem;
+    padding: 2rem 1rem;
+  }
+  .gallery-images {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
